@@ -174,6 +174,12 @@ DOI: [10.5334/jors.451](https://doi.org/10.5334/jors.451)
 ## ![icon](/assets/img/icon/zebrafish.png) Genome analysis {#GENOMES}
 
 <dl>
+<dt>Author Correction: Reference genomes and fossils revise bat family phylogeny and biogeography.</dt>
+<dd>
+Morales AE _et al._ \\
+_Nature_ \\
+DOI: [10.1038/s41586-026-11403-9](https://doi.org/10.1038/s41586-026-11403-9)
+</dd>
 <dt>Reference genomes and fossils revise bat family phylogeny and biogeography.</dt>
 <dd>
 Morales AE _et al._ \\
