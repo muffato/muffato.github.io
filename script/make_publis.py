@@ -180,7 +180,7 @@ def retrieve_publications():
         if ('Muffato' not in publi['authorString']) and ('consortium' not in publi['authorString'].lower()) and ('tree of life programme' not in publi['authorString'].lower()):
             print('SKIP', publi.get('pmcid'), publi['doi'], publi['title'], publi['authorString'].lower(), file=sys.stderr)
             continue
-        if "correction" in publi["pubTypeList"]["pubType"]:
+        if "correction" in publi["pubTypeList"]["pubType"] or "Published Erratum" in publi["pubTypeList"]["pubType"]:
             print('ERRATUM', publi.get('pmcid'), publi['doi'], publi['title'], file=sys.stderr)
             continue
         yield publi

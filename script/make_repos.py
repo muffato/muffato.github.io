@@ -57,6 +57,7 @@ REPOS: Dict[str, List[str]] = {
         'sanger-tol/blobtoolkit',
         'sanger-tol/busco',
         'sanger-tol/insdcdownload',
+        'sanger-tol/ensembldownload',
         'sanger-tol/ensemblrepeatdownload',
         'sanger-tol/ensemblgenedownload',
         'sanger-tol/readmapping',
