@@ -116,6 +116,11 @@ Last contribution: 2026-11
 Nextflow pipeline to run the BUSCO \\
 Last contribution: 2026-11
 </dd>
+<dt>[sanger-tol/ensembldownload](https://github.com/sanger-tol/ensembldownload)</dt>
+<dd>
+Nextflow DSL2 pipeline to download annotations and analyses from Ensembl. \\
+Last contribution: 2026-11
+</dd>
 <dt>[sanger-tol/ensemblgenedownload](https://github.com/sanger-tol/ensemblgenedownload)</dt>
 <dd>
 Nextflow DSL2 pipeline to download gene annotations from Ensembl. \\
