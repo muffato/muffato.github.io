@@ -50,7 +50,12 @@ eHive was responsible for scheduling and executing in excess of 1,000 CPU years 
 
 I led the team from Javier's departure in 2013 until 2019, overseeing automation of our production processes. In my final year I supported the transition to the next project leader as Principal Developer, continuing to oversee software development.
 
-I joined the [![icon](/assets/img/icon/sanger.png) Wellcome Sanger Institute](https://www.sanger.ac.uk/) in 2021 to create the Informatics Infrastructure team for the [![icon](/assets/img/icon/tol.png) Tree of Life programme](https://www.sanger.ac.uk/programme/tree-of-life/). I helped shape the team into its current form.
+I joined the [![icon](/assets/img/icon/sanger.png) Wellcome Sanger Institute](https://www.sanger.ac.uk/) in 2021 to create the Informatics Infrastructure team for the [![icon](/assets/img/icon/tol.png) Tree of Life programme](https://www.sanger.ac.uk/programme/tree-of-life/).
+I shaped the team into its current form, making it a centrepiece of the programme in three areas:
+
+- large-scale genome analysis pipelines for faculty teams;
+- environment for high-volume data production, incl. application deployment and pipeline orchestration;
+- data management and curation our production databases.
 
 ## Contact
 
