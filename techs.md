@@ -14,7 +14,7 @@ stage (novice, advanced beginner, competent, proficient, expert, master) I achie
 | Python | ![topic](/assets/img/topics/python.png) | ![4 &#x2605;](/assets/img/4.svg) | 2006- |
 | Perl | ![topic](/assets/img/topics/perl.png) | ![4 &#x2605;](/assets/img/4.svg) | 2008-2021 |
 | Java | ![topic](/assets/img/topics/java.png) | ![3 &#x2605;](/assets/img/3.svg) | 2004-2020 |
-| C++ | ![topic](/assets/img/topics/cpp.png) | ![3 &#x2605;](/assets/img/3.svg) | 1999-2020 |
+| C++ | ![topic](/assets/img/topics/cpp.png) | ![3 &#x2605;](/assets/img/3.svg) | 1998-2003 |
 | C | ![topic](/assets/img/topics/c.png) | ![3 &#x2605;](/assets/img/3.svg) | 1997-2020 |
 | R | ![topic](/assets/img/topics/r.png) | ![3 &#x2605;](/assets/img/2.svg) | 2008-2020 |
 | Groovy | ![topic](/assets/img/topics/groovy.png) | ![2 &#x2605;](/assets/img/2.svg) | 2022- |
@@ -52,7 +52,7 @@ stage (novice, advanced beginner, competent, proficient, expert, master) I achie
 
 |---|---|---|---|
 | Platform LSF | ![topic](/assets/img/topics/lsf.png) | ![4 &#x2605;](/assets/img/4.svg) | 2011- |
-| HTCondor | ![topic](/assets/img/topics/htcondor.png) | ![5 &#x2605;](/assets/img/5.svg) | 2006-2010, 2017 |
+| HTCondor | ![topic](/assets/img/topics/htcondor.png) | ![4 &#x2605;](/assets/img/4.svg) | 2006-2010, 2017 |
 | Grid Engine | ![topic](/assets/img/topics/gridengine.png) | ![1 &#x2605;](/assets/img/1.svg) | 2017 |
 | PBS | ![topic](/assets/img/topics/pbs.png) | ![1 &#x2605;](/assets/img/1.svg) | 2017 |
 | Slurm | ![topic](/assets/img/topics/slurm.png) | ![1 &#x2605;](/assets/img/1.svg) | 2020 |
@@ -61,7 +61,7 @@ stage (novice, advanced beginner, competent, proficient, expert, master) I achie
 ### Workflow management
 
 | eHive workflow manager | ![topic](/assets/img/topics/guihive.png) | ![6 &#x2605;](/assets/img/6.svg) | 2011-2025 |
-| Nextflow | ![topic](/assets/img/topics/nextflow.png) | ![4 &#x2605;](/assets/img/4.svg) | 2019- |
+| Nextflow | ![topic](/assets/img/topics/nextflow.png) | ![5 &#x2605;](/assets/img/5.svg) | 2019- |
 | Snakemake | ![topic](/assets/img/topics/snakemake.png) | ![3 &#x2605;](/assets/img/3.svg) | 2019- |
 | Prefect | ![topic](/assets/img/topics/prefect.png) | ![3 &#x2605;](/assets/img/3.svg) | 2023- |
 | CWL | ![topic](/assets/img/topics/cwl.png) | ![1 &#x2605;](/assets/img/1.svg) | 2016 |
@@ -89,11 +89,13 @@ stage (novice, advanced beginner, competent, proficient, expert, master) I achie
 | Git (command-line) &amp; GitHub | ![topic](/assets/img/topics/git.png) | ![5 &#x2605;](/assets/img/5.svg) | 2011- |
 | CI/CD on Travis | ![topic](/assets/img/topics/travis.png) | ![4 &#x2605;](/assets/img/4.svg) | 2014-2020 |
 | CI/CD on GitHub | ![topic](/assets/img/topics/github.png) | ![2 &#x2605;](/assets/img/2.svg) | 2019- |
-| CI/CD on GitLab | ![topic](/assets/img/topics/gitlab.png) | ![2 &#x2605;](/assets/img/2.svg) | 2019- |
+| CI/CD on GitLab | ![topic](/assets/img/topics/gitlab.png) | ![3 &#x2605;](/assets/img/3.svg) | 2019- |
 | Ansible | ![topic](/assets/img/topics/ansible.png) | ![1 &#x2605;](/assets/img/1.svg) | 2021 |
 {: class="skills"}
 
 ### Applications
+
+_As a user **and** a project/workspace/organisation admin_
 
 |---|---|---|---|
 | Jira | ![topic](/assets/img/topics/jira.png) | ![4 &#x2605;](/assets/img/4.svg) | 2012- |
