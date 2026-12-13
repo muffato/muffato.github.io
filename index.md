@@ -64,5 +64,5 @@ Various profile pages with contact details &#x1F44B;:
 * my [![icon](/assets/img/icon/linkedin.png) LinkedIn profile](https://uk.linkedin.com/in/matthieu-muffato),
 * my [![icon](/assets/img/icon/github.png) GitHub page](https://github.com/muffato).
 
-Send me a message in &#x1F1EC;&#x1F1E7; English or in &#x1F1EB;&#x1F1F7; French.
-Feel free to message me in English or French. My Spanish and Korean are limited for professional use.
+Send me a message in <span title="C1">&#x1F1EC;&#x1F1E7; English</span> or in <span title="C2">&#x1F1EB;&#x1F1F7; French</span>.
+My <span title="A2">&#x1F1EA;&#x1F1F8; Spanish</span> and <span title="A1">&#x1F1F0;&#x1F1F7; Korean</span> are limited for professional use.
