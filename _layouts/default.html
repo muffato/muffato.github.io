@@ -20,7 +20,7 @@
           <img width="250px" src="{{site.logo | relative_url}}" alt="Logo" />
         {% endif %}
 
-        <p>{{ site.description | default: site.github.project_tagline }}</p>
+        <p class="description">{{ site.description | default: site.github.project_tagline }}</p>
 
         {% assign pages = site.pages | sort_natural: "position" %}
         {% for page in pages %}
