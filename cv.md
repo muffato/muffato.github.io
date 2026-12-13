@@ -30,10 +30,22 @@ I arranged the team's growth in two phases:
 My ambition is to provide the most efficient platform for assembling and
 [analysing genomes at an unprecedented scale](https://doi.org/10.5281/zenodo.8063873). The Tree of Life projects will generate tens of thousands of high-quality genomes in the coming years — more than have ever been sequenced. This is a challenging and exciting endeavour that will shape the future of biology.
 
-I'm especially proud to have introduced rigorous nf-core best practices (even [extending the tooling](https://doi.org/10.5281/zenodo.13913055)) and Nextflow pipeline standards into the programme ([talk](https://youtu.be/w4RGam3T8iQ?si=VClvr11swxxMbylO)).
-I also helped shift our teams' focus toward compute efficiency and green computing ([talk](https://youtu.be/e1UcnkI8-Fk?si=47r-wRJ3_SXHVKNM)).
+We act as the interface between the Tree of Life teams (assembly production and faculty research) and Sanger’s IT teams, collaborating with informatics groups across other programmes.
+Our work spans engineering, HPC, and large-scale analyses and data, with a strong emphasis on the FAIR principles, metadata tracking, and quality control.
+The team supports the "Genome Engine" from beginning to end.
 
-We act as the interface between the Tree of Life teams (assembly production and faculty research) and Sanger’s IT teams, collaborating with informatics groups across other programmes. Our work spans assembly methods, genomics, comparative genomics, cloud computing, and large-scale analyses, with a strong emphasis on metadata tracking, quality control, and event recording. The team supports the "Genome Engine" from beginning to end.
+I lead the Genome After-Party initiative: the centralisation of standard genome analysis workflows, deploying core pipelines that run across all assemblies to cut redundant compute and storage across the community.
+I'm especially proud to have introduced rigorous nf-core best practices (even [extending the tooling](https://doi.org/10.5281/zenodo.13913055)) and Nextflow pipeline standards into the programme ([talk](https://youtu.be/w4RGam3T8iQ?si=VClvr11swxxMbylO)).
+
+I established [extensive pipeline development standards](https://pipelines.tol.sanger.ac.uk/docs/usage/gap_pipelines)
+and [standardized output file-naming conventions](https://pipelines.tol.sanger.ac.uk/docs/usage/gap_conventions) for all Genome After-Party pipelines.
+I designed the HPC directory architecture for all Tree of Life data and wrote a custom Python CLI to manage species, assembly, scratch, and pipeline output directories (including automated backups and integrity checks).
+I designed the relational database schema to store all workflow outputs and link to metadata.
+
+I made the strategic decision to adopt Kubernetes for containerised application deployment and `shpc` (Singularity HPC) for HPC software deployment.
+I authored the installation guidelines defining clear boundaries across `shpc` containers, Conda environments, and bare-metal installations.
+I also helped shift our teams' focus toward compute efficiency and green computing ([talk](https://youtu.be/e1UcnkI8-Fk?si=47r-wRJ3_SXHVKNM)),
+cutting pipeline compute footprints by up to 40%.
 
 In parallel, I serve as Head of Informatics for Tree of Life. In this role I represent and support Tree of Life informatics within the Institute by ensuring sufficient IT capacity and policy compliance, and by drafting strategy and policy documents for the department, the Institute, and partner projects such as ERGA ([links](https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A%220000-0002-7860-3560%22&f=resource_type%3Apublication)).
 
@@ -72,6 +84,8 @@ production under tight deadlines. Processing of large datasets. User support (da
 I managed the Comparative Genomics team for Ensembl, including development of the eHive workflow manager.
 
 We integrated [TreeFam activities into Ensembl](https://doi.org/10.7490/f1000research.1112451.1) and prioritised scaling up analyses while [maintaining high data quality](https://f1000research.com/posters/6-1894), introducing [novel metrics](https://doi.org/10.7490/f1000research.1115084.1) to monitor performance.
+We overhauled Ensembl Compara's core API, SQL database schemas, and eHive workflows, enabling tables to scale beyond 1 billion entries and boosting peak compute throughput from 200 to 6,000 concurrent tasks
+Ensembl Compara was an active member of the international *Quest for Orthologs* consortium working group, helping establish automated QC, production testing, and standardized benchmarking for orthology prediction.
 
 During this period we published landmark papers describing [comparative resources](https://doi.org/10.1093/database/bav096) and [ncRNA phylogenetic analyses](https://doi.org/10.1093/database/bav127).
 

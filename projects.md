@@ -16,10 +16,11 @@ I administer Tree of Life's participation in the Google Summer of Code programme
 I solicit and help write project ideas across the department (and even other Sanger teams !),
 prepare and oversee the application, and assist with candidate and project selection.
 
-We are eminently grateful to Google Summer of Code for having us selected in
+We are eminently grateful to Google Summer of Code for selecting usselected in
 [2022](https://summerofcode.withgoogle.com/archive/2022/organizations/wellcome-sanger-institute),
 [2024](https://summerofcode.withgoogle.com/archive/2024/organizations/wellcome-sanger-institute),
-and [2025](https://summerofcode.withgoogle.com/archive/2025/organizations/wellcome-sanger-institute).
+and [2025](https://summerofcode.withgoogle.com/archive/2025/organizations/wellcome-sanger-institute),
+and for funding a total of eight projects.
 
 ## 2025 Google Summer of Code Mentor
 
