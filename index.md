@@ -6,7 +6,6 @@ position: 1
 ## About
 
 I lead the [Informatics Infrastructure team](https://www.sanger.ac.uk/group/tree-of-life-informatics-infrastructure/)
-I lead the [Informatics Infrastructure team](https://www.sanger.ac.uk/group/tree-of-life-informatics-infrastructure/)
 for the [![icon](/assets/img/icon/tol.png) Tree of Life programme](https://www.sanger.ac.uk/programme/tree-of-life/)
 at the [![icon](/assets/img/icon/sanger.png) Wellcome Sanger Institute](https://www.sanger.ac.uk/).
 
