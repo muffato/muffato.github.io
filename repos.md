@@ -36,6 +36,16 @@ Last contribution: 2021-01
 The Ensembl Compara Perl API and SQL schema \\
 Last contribution: 2020-12
 </dd>
+<dt>[Ensembl/plant_tools](https://github.com/Ensembl/plant_tools)</dt>
+<dd>
+Tools and documentation for Plants \\
+Last contribution: 2020-09
+</dd>
+<dt>[Ensembl/ensj-healthcheck](https://github.com/Ensembl/ensj-healthcheck)</dt>
+<dd>
+Ensembl's Automated QC Framework \\
+Last contribution: 2020-02
+</dd>
 <dt>[Ensembl/treebest](https://github.com/Ensembl/treebest)</dt>
 <dd>
 TreeBeST: Tree Building guided by Species Tree (Ensembl Compara modifications) \\
@@ -45,6 +55,11 @@ Last contribution: 2019-06
 <dd>
 Python wrapper of the Ensembl REST API \\
 Last contribution: 2019-06
+</dd>
+<dt>[Ensembl/pantherScore](https://github.com/Ensembl/pantherScore)</dt>
+<dd>
+Modified version of pantherScore that is used to classify proteins in the Ensembl Compara / TreeFam pipeline \\
+Last contribution: 2016-06
 </dd>
 </dl>
 
@@ -165,6 +180,11 @@ Last contribution: 2026-11
 <dd>
 Nextflow DSL2 pipeline to generate a Genome Note, including assembly statistics, quality metrics, and Hi-C contact maps. This workflow is part of the Tree of Life production suite. \\
 Last contribution: 2026-10
+</dd>
+<dt>[sanger-tol/genomeassembly](https://github.com/sanger-tol/genomeassembly)</dt>
+<dd>
+A Nextflow pipeline for the production of genome assemblies from long reads and Hi-C data for the Tree of Life project \\
+Last contribution: 2025-12
 </dd>
 </dl>
 

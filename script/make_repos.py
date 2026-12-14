@@ -35,12 +35,14 @@ REPOS: Dict[str, List[str]] = {
     'COMPARA': [
         'Ensembl/treebest',
         'Ensembl/ensembl-compara',
-        # 'Ensembl/ensj-healthcheck',
+        'Ensembl/ensj-healthcheck',
         'muffato/docker-ensembl-linuxbrew-compara',
         'muffato/docker-ensembl-linuxbrew-basic-dependencies',
         # 'muffato/ensembl-mysql-monitor',
         # 'muffato/ensembl-tools',
         'muffato/pyEnsemblRest',
+        'Ensembl/pantherScore',
+        'Ensembl/plant_tools',
     ],
     'EHIVE': [
         'Ensembl/ensembl-hive',
@@ -67,6 +69,7 @@ REPOS: Dict[str, List[str]] = {
         'sanger-tol/variantcalling',
         'sanger-tol/variantcomposition',
         'sanger-tol/nf-core-modules',
+        'sanger-tol/genomeassembly',
     ],
     'NFCORE': [
         'nf-core/modules',
